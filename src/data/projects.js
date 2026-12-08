@@ -39,5 +39,18 @@ export const projects = [
     images: [
       `${import.meta.env.BASE_URL}assets/Cabinet.png`
     ]
+  },
+  {
+    id: 4,
+    titleEn: "DuniPretty",
+    titleFr: "DuniPretty",
+    descriptionEn: "Full-stack e-commerce platform specialized in beauty and skincare products. Users can discover products, view details, manage their cart and orders, alongside an admin dashboard for managing products, customers, and orders.",
+    descriptionFr: "Développement d'une plateforme e-commerce spécialisée dans les produits de beauté et de skincare. L'application permet aux utilisateurs de découvrir les produits, consulter leurs détails, gérer leur panier et leurs commandes. Elle intègre également un espace d'administration pour la gestion des produits, des clients et des commandes.",
+    tech: ["React.js", "Laravel", "MySQL / TiDB Cloud", "Docker"],
+    github: "https://github.com/Dunia-sdk/DuniPretty",
+    demo: "https://dunipretty.alwaysdata.net/",
+    images: [
+      `${import.meta.env.BASE_URL}assets/duniaPretty.png`
+    ]
   }
 ];
